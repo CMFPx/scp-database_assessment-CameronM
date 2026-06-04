@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #c9c9c9;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+header {
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #cc0000;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  letter-spacing: 4px;
+}
+
+.back-btn {
+  margin-top: 1rem;
+  background: none;
+  border: 1px solid #444;
+  color: #aaa;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.back-btn:hover {
+  border-color: #cc0000;
+  color: #fff;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.list-header h2 {
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.add-btn {
+  background-color: #cc0000;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 1px;
+}
+
+.add-btn:hover {
+  background-color: #ff1a1a;
+}
+
+.loading {
+  color: #555;
+  font-style: italic;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background-color: #111;
+  border: 1px solid #222;
+  padding: 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #cc0000;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.item-number {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.class-badge {
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.class-badge.large {
+  font-size: 1rem;
+}
+
+.card-desc {
+  color: #777;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.detail-container {
+  max-width: 750px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.detail-header h2 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.detail-section {
+  margin-bottom: 1.5rem;
+  border-left: 3px solid #cc0000;
+  padding-left: 1rem;
+}
+
+.detail-section h3 {
+  color: #cc0000;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.detail-section p {
+  color: #aaa;
+  line-height: 1.7;
+  font-size: 0.92rem;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.edit-btn {
+  background: none;
+  border: 1px solid #555;
+  color: #aaa;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.edit-btn:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.delete-btn {
+  background: none;
+  border: 1px solid #cc0000;
+  color: #cc0000;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+  color: #fff;
+}
+
+.form-container {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.form-container h2 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.form-container label {
+  color: #888;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+  background-color: #111;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 0.6rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.form-container input:focus,
+.form-container select,
+.form-container textarea:focus {
+  outline: none;
+  border-color: #cc0000;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
